@@ -1,4 +1,4 @@
-let X=20
+let X=2
 let P=80
 let result=(P*100)/(100-X)
 console.log(result)
